@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="icon" href="App.png" type="image/png">
+<link rel="icon" href="../App.png" type="image/png">
 <meta name="description" content="Ваш гид по созданию объявлений на RMRP! Здесь собраны в точности правильные названия авто, одежды и всего прочего для корректной подачи объявлений.">
-<meta property="og:title" content="Таблица ППО ♡ RMRP">
+<meta property="og:title" content="Таблица ППО 2.0 ♡ RMRP">
 <meta property="og:description" content="Ваш гид по созданию объявлений на RMRP! Здесь собраны в точности правильные названия авто, одежды и всего прочего для корректной подачи объявлений.">
 <meta property="og:image" content="https://www.table-ppo.ru/App.png">
-<meta property="og:url" content="https://www.table-ppo.ru/">
+<meta property="og:url" content="https://www.table-ppo.ru/table-ppo-2/">
 <meta property="og:type" content="website">
-<title>Таблица ППО | RMRP</title>
+<title>Таблица ППО 2.0 ♡ RMRP</title>
 <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-database-compat.js"></script>
 <script>
@@ -28,21 +28,21 @@
         }
         })();
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
 <div class="container93">
 <div class="link-wrapper left-linkk">
     <a class="image-link" href="https://discord.gg/NURVUYuanQ" target="_blank" rel="noopener noreferrer">
-      <img src="discord.png" alt="Discord" width="38" height="29">
+      <img src="../discord.png" alt="Discord" width="38" height="29">
       <span class="image-link-text">Связь дискорд</span>
     </a>
   </div>
 
   <div class="link-wrapper left-link">
     <a class="image-link" href="https://drive.google.com/file/d/1Rnq6N7Kxvve6iFEuRyJbXh_a5YZMQGiJ/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-      <img src="App.png" alt="Приложение" width="32" height="32">
+      <img src="../App.png" alt="Приложение" width="32" height="32">
       <span class="image-link-text">Приложение</span>
     </a>
   </div>
@@ -61,6 +61,7 @@
     </div>
 </div>
 
+<!-- Кнопка для запуска инструкции (можно разместить где угодно, например, в хедере или футере) -->
 <button id="start-tutorial-btn">Инструкция</button>
 
 <button id="toggleControlsButton" style="font-size: 22px;">Настройки бинда для приложения</button>
@@ -86,24 +87,25 @@
   <button class="theme-option opt-3" data-theme="pink"  data-tip="PickMe тема" aria-label="Пикми тема">🩷</button>
   <button class="theme-option opt-4" data-theme="gta"  data-tip="GTA тема" aria-label="GTA тема">𝐕</button>
   <button class="theme-option opt-5" data-theme="NewYear"  data-tip="New Year тема" aria-label="New Year тема">🎄</button>
-  <button class="theme-option opt-6" data-theme="anime"  data-tip="Anime тема" aria-label="Аниме тема">⛩️</button>
+  <button class="theme-option opt-6" data-theme="anime"  data-tip="Anime тема" aria-label="Аниме тянки">⛩️</button>
   <button class="theme-option opt-7" data-theme="cpu"  data-tip="Производительная тема" aria-label="Производительная тема">🚀</button>
   <button class="theme-option opt-8" data-theme="custom" data-tip="Своя тема" aria-label="Своя тема" onclick="openCustomThemeModal()">🎨</button>
   <!--<button class="theme-option opt-9" data-theme="2"  data-tip="2 тема" aria-label="2 тема"></button>-->
 </div>
 
-<section id="table1" class="sectionTWO table-section">
+<section id="table2" class="sectionTWO table-section">
+
   <div class="container">
   <div class="header-wrapper">
   <div class="container57">
     <div class="table-header"><div class="dropdown">
-      <h2 class="table-title">Таблица ППО &#9825; RMRP<button class="dropdown-button">&#9660;</button></h2>
+      <h2 class="table-title">Таблица ППО 2.0 &#9825; RMRP<button class="dropdown-button">&#9660;</button></h2>
         <div class="dropdown-content">
-          <a href="./">Таблица ППО</a>
-          <a href="./table-ppo-2/">Таблица ППО 2.0</a>
-          <a href="./search-ppo/">Поиск ППО</a>
-          <a href="./search-ppo-2/">Поиск ППО 2.0</a>
-          <a href="./choice-ppo/">Выбор ППО</a>
+          <a href="../">Таблица ППО</a>
+          <a href="../table-ppo-2/">Таблица ППО 2.0</a>
+          <a href="../search-ppo/">Поиск ППО</a>
+          <a href="../search-ppo-2/">Поиск ППО 2.0</a>
+          <a href="../choice-ppo/">Выбор ППО</a>
         </div>
       </div>
     </div>
@@ -116,9 +118,9 @@
     <span class="legend-icon">&#9650;</span>
   </div> 
     <div id="legend-content" class="legend-content">
-      <div class="main-container">
-        <div class="top-section">
-            <div class="tuning-col">
+    <div class="main-container">
+    <div class="top-section">
+    <div class="tuning-col">
     <h3>Сокращения:</h3>
     а/м - Автомобиль<br>
     г/н - Государственный номер<br>
@@ -202,15 +204,15 @@
     Goyard - Гаярд<br>
     Mizzuno - Мицуно<br>
     Mind - Майнд<br>
-    Stüssy - Стусси<br>
+    Stüssy - Стусси<br> 
     </div>
   </div>
 </div>
 
-  <!-- НИЖНИЙ БЛОК (Марки авто, разбитые на 4 колонки) -->
-  <div class="bottom-section">
-  <h3>Наименования марок автомобилей:</h3>
-  <div class="autocolumns-4">
+     <!-- НИЖНИЙ БЛОК (Марки авто, разбитые на 4 колонки) -->
+    <div class="bottom-section">
+    <h3>Наименования марок автомобилей:</h3>
+    <div class="autocolumns-4">
     BMW - Бумер<br>
     Mercedes-Benz - МБ<br>
     Land Rover - Ровер<br>
@@ -279,7 +281,7 @@
       Отказы / полезное
       <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="helper">
+    <div class="items" id="helper2">
 </div>
 </div>
 
@@ -288,7 +290,7 @@
       Куплю автомобиль
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="auto-buy">
+    <div class="items" id="auto-buy2">
 </div>
 </div>
 
@@ -297,7 +299,7 @@
       Продам автомобиль
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="auto-sell">
+    <div class="items" id="auto-sell2">
 </div>
 </div>
 
@@ -306,7 +308,7 @@
       Куплю велосипед / мотоцикл
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="moto-buy">
+    <div class="items" id="moto-buy2">
 </div>
 </div>
 
@@ -315,7 +317,7 @@
       Продам велосипед / мотоцикл
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="moto-sell">
+    <div class="items" id="moto-sell2">
 </div>
 </div>
 
@@ -324,7 +326,7 @@
       Куплю служебный транспорт
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="specauto-buy">
+    <div class="items" id="specauto-buy2">
 </div>
 </div>
 
@@ -333,7 +335,7 @@
       Продам служебный транспорт
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="specauto-sell">
+    <div class="items" id="specauto-sell2">
 </div>
 </div>
 
@@ -342,7 +344,7 @@
       Куплю вертолет
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="copter-buy">
+    <div class="items" id="copter-buy2">
 </div>
 </div>
 
@@ -351,7 +353,7 @@
       Продам вертолет
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="copter-sell">
+    <div class="items" id="copter-sell2">
 </div>
 </div>
 
@@ -360,7 +362,7 @@
       Куплю лодку
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="ship-buy">
+    <div class="items" id="ship-buy2">
 </div>
 </div>
 
@@ -369,7 +371,7 @@
       Продам лодку
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="ship-sell">
+    <div class="items" id="ship-sell2">
 </div>
 </div>
 
@@ -378,7 +380,7 @@
       Требуются услуги
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="service-sell">
+    <div class="items" id="service-sell2">
 </div>
 </div>
 
@@ -387,7 +389,7 @@
       Предоставляю услуги
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="service-buy">
+    <div class="items" id="service-buy2">
 </div>
 </div>
 
@@ -396,7 +398,7 @@
       Передаю привет фракции
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="hello">
+    <div class="items" id="hello2">
 </div>
 </div>
 
@@ -405,7 +407,7 @@
       Куплю недвижимость
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="home-buy">
+    <div class="items" id="home-buy2">
 </div>
 </div>
 
@@ -414,7 +416,7 @@
       Продам недвижимость
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="home-sell">
+    <div class="items" id="home-sell2">
 </div>
 </div>
 
@@ -423,7 +425,7 @@
       Куплю бизнес
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="biz-buy">
+    <div class="items" id="biz-buy2">
 </div>
 </div>
 
@@ -432,7 +434,7 @@
       Продам бизнес
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="biz-sell">
+    <div class="items" id="biz-sell2">
 </div>
 </div>
 
@@ -441,7 +443,7 @@
       Куплю одежду / аксессуар
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="cloth-buy">
+    <div class="items" id="cloth-buy2">
 </div>
 </div>
 
@@ -450,7 +452,7 @@
       Продам одежду / аксессуар
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="cloth-sell">
+    <div class="items" id="cloth-sell2">
 </div>
 </div>
 
@@ -459,7 +461,7 @@
       Куплю флаг
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="flag-buy">
+    <div class="items" id="flag-buy2">
 </div>
 </div>
 
@@ -468,16 +470,16 @@
       Продам флаг
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="flag-sell">
+    <div class="items" id="flag-sell2">
 </div>
 </div>
 
-  <div class="section">
+<div class="section">
     <div class="section-header">
       Куплю номерную рамку
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="frame-buy">
+    <div class="items" id="frame-buy2">
 </div>
 </div>
 
@@ -486,7 +488,7 @@
       Продам номерную рамку
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="frame-sell">
+    <div class="items" id="frame-sell2">
 </div>
 </div>
 
@@ -495,7 +497,7 @@
       Куплю рыбу
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="fish-buy">
+    <div class="items" id="fish-buy2">
 </div>
 </div>
 
@@ -504,7 +506,7 @@
       Продам рыбу
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="fish-sell">
+    <div class="items" id="fish-sell2">
 </div>
 </div>
 
@@ -513,7 +515,7 @@
       Куплю клад
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="treasure-buy">
+    <div class="items" id="treasure-buy2">
 </div>
 </div>
 
@@ -522,7 +524,7 @@
       Продам клад
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="treasure-sell">
+    <div class="items" id="treasure-sell2">
 </div>
 </div>
 
@@ -531,7 +533,7 @@
       Куплю гриб
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="mushroom-buy">
+    <div class="items" id="mushroom-buy2">
 </div>
 </div>
 
@@ -540,7 +542,7 @@
       Продам гриб
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="mushroom-sell">
+    <div class="items" id="mushroom-sell2">
 </div>
 </div>
 
@@ -549,7 +551,7 @@
       Куплю диски
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="wheel-buy">
+    <div class="items" id="wheel-buy2">
 </div>
 </div>
 
@@ -558,7 +560,7 @@
       Продам диски
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="wheel-sell">
+    <div class="items" id="wheel-sell2">
 </div>
 </div>
 
@@ -567,7 +569,7 @@
       Куплю инвентарный предмет
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="inventory-buy">
+    <div class="items" id="inventory-buy2">
 </div>
 </div>
 
@@ -576,7 +578,7 @@
       Продам инвентарный предмет
     <span class="toggle-icon" id="icon-section-automobiles">&#9650;</span>
     </div>
-    <div class="items" id="inventory-sell">
+    <div class="items" id="inventory-sell2">
 </div>
 </div>
 </section>
@@ -707,7 +709,7 @@
   </div>
 </div>
 
-<script src="js/firebase-config.js"></script>
-<script src="js/all.js"></script>
+<script src="../js/firebase-config.js"></script>
+<script src="../js/all.js"></script>
 </body>
 </html>
